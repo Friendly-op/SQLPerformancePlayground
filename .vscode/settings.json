@@ -1,0 +1,16 @@
+{
+    "mssql.connections": [
+        {
+            "server": "localhost",
+            "database": "",
+            "authenticationType": "Integrated",
+            "profileName": "Local SQL Server"
+        }
+    ],
+    "files.associations": {
+        "*.sql": "sql"
+    }
+}
+
+
+
